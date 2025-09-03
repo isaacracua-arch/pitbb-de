@@ -1,0 +1,109 @@
+header{
+      background-color:red;
+}
+body{
+    font-family: "Momtserrat", sans-serif;
+    overflow-x: hidden;
+}
+.nostros{
+    text-align: justify;
+    line-height: 4em;
+}
+#menu a{
+    font-size: 18px;
+    font-weight: bold;
+    color: blueviolet;
+}
+#menu button{
+    font-size: 18px;
+    font-weight: bold;
+}
+.carrousel-inner {
+    max-height: 39rem;
+}
+@media (max-width:768px) {
+    #intro, #equipo {
+        width: 90% !important;
+    }
+    .servicio-fila {
+        width: 100% !important;
+        text-align: center;
+        }
+}
+@media(max-width: 576px) {
+    .icino-wrap{
+        flex-wrap:where;
+        justify-content:center !important;
+    }
+    #bg-contacto {
+        top:-110px;
+    }
+}
+.mapa {
+    background: url();
+    width:200%;
+    height:500px;
+}
+#local {
+    background: #f3f3f3;
+    padding-bottom:300px;
+    display:flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 50%;
+    margin-left: 100px;
+    padding-top: 150px;
+}
+footer {
+    background-color: #1b2a4e;
+    min-height:100px;
+}
+footer p {
+    color: #f3f3f3;
+    text-align:center;
+}
+#iconos i {
+    font-size:26px;
+    padding: 0 8px;
+    color: #f3f3f3;
+}
+@media(max-width:1200px){
+    #local {
+        flex-wrap:wrah;
+        padding-top:30px;
+    }
+
+    .wrapper{
+        width:90%;
+        margin:auto;
+        padding-top:50px;
+    }
+
+}
+
+#numeros-local div {
+    padding:0 20px 0 0;
+    height:48px;
+}
+
+#numeros-local div:not(:last-child){
+    border-right: 2px  solid #3f3f3f;
+}
+
+#numeros-local div:not(:first-child){
+    padding-left: 20px;
+}
+#numeros-local p {
+    margin: 0;
+}
+#bg-contacto {
+    position:relative;
+    top:-130px;
+}
+
+
+ #titulo-formulario {
+    color: #3f3f3f;
+}
